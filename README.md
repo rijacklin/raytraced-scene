@@ -8,3 +8,13 @@ The scene is tested for compilation and execution on macOS and Linux. Windows is
 
 1. Run `make` in root of cloned repo
 2. Run the executable binary located at ./out/main
+
+## Usage
+
+This is mostly a static scene to show raytraced lighting effects.
+
+![Default scene showing marble with a mirror surface on the left and another marble textured with a wood pattern on the right](scene.png "Scene")
+
+To dynamically adjust lighting components (within pre-set ranges), right-click on the scene and select from the provided menu options.
+
+![right-click menu options displayed over scene](menu.png "Menu")
